@@ -1,0 +1,138 @@
+.page {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.main {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  max-width: 1120px;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 6rem 1.5rem 4rem;
+}
+
+.glow {
+  position: absolute;
+  inset: auto -12rem -10rem auto;
+  height: 24rem;
+  width: 24rem;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgb(255 184 76 / 0.5), transparent 70%);
+  filter: blur(20px);
+}
+
+.eyebrow {
+  width: fit-content;
+  border: 1px solid rgb(107 114 128 / 0.4);
+  border-radius: 999px;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #d6d3d1;
+}
+
+.hero {
+  max-width: 48rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.94;
+  letter-spacing: -0.06em;
+  color: #f8fafc;
+  text-wrap: balance;
+}
+
+.summary {
+  max-width: 40rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #cbd5e1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  min-height: 13rem;
+  border: 1px solid rgb(148 163 184 / 0.16);
+  border-radius: 1.5rem;
+  background:
+    linear-gradient(180deg, rgb(30 41 59 / 0.72), rgb(15 23 42 / 0.88)),
+    #0f172a;
+  padding: 1.5rem;
+  box-shadow: 0 20px 45px rgb(2 6 23 / 0.22);
+}
+
+.card h2 {
+  margin-bottom: 0.85rem;
+  font-size: 1.25rem;
+  color: #f8fafc;
+}
+
+.card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.links a {
+  border-radius: 999px;
+  padding: 0.95rem 1.25rem;
+  font-weight: 600;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.primary {
+  background: #f59e0b;
+  color: #111827;
+}
+
+.secondary {
+  border: 1px solid rgb(148 163 184 / 0.24);
+  color: #f8fafc;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .links a:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding-top: 4rem;
+  }
+
+  .links a {
+    width: 100%;
+    text-align: center;
+  }
+}
